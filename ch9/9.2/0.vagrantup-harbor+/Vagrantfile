@@ -7,6 +7,7 @@ ctrd_V   = '1.6.31-1'  # Containerd
 Vagrant.configure("2") do |config|
   config.vm.define "harbor" do |cfg|
     cfg.vm.box = "sysnet4admin/Ubuntu-k8s"
+    cfg.vm.box_url = "https://box.kuberneteslab.dev/sysnet4admin/Ubuntu-k8s"
     cfg.vm.provider "virtualbox" do |vb|
       vb.name = "9.2.harbor(github_SysNet4Admin)"
       vb.cpus = 1
